@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Système de Gestion de Bibliothèque</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📚 Gestion de Bibliothèque</h1>   
+
+  <!-- Gestion Livres -->
+  <section>
+    <h2>Ajouter un Livre</h2>
+    <form id="form-livre">
+      <input type="text" id="titre" placeholder="Titre" required>
+      <input type="text" id="auteur" placeholder="Auteur" required>
+      <input type="text" id="isbn" placeholder="ISBN" required>
+      <input type="number" id="annee" placeholder="Année" required>
+      <input type="text" id="genre" placeholder="Genre" required>
+      <button type="submit">Ajouter</button>
+    </form>
+    <button id="vider-livres">Vider tous les livres</button>
+    <div id="liste-livres"></div>
+  </section>
+
+  <!-- Gestion Utilisateurs -->
+  <section>
+    <h2>Ajouter un Utilisateur</h2>
+    <form id="form-utilisateur">
+      <input type="text" id="nom" placeholder="Nom" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="telephone" placeholder="Téléphone">
+      <button type="submit">Ajouter</button>
+    </form>
+    <button id="vider-utilisateurs">Vider tous les utilisateurs</button>
+    <div id="liste-utilisateurs"></div>
+  </section>
+
+  <!-- Gestion Emprunts -->
+  <section>
+    <h2>Emprunter un Livre</h2>
+    <form id="form-emprunt">
+      <input type="number" id="utilisateurId" placeholder="ID Utilisateur" required>
+      <input type="number" id="livreId" placeholder="ID Livre" required>
+      <button type="submit">Emprunter</button>
+    </form>
+    <div id="liste-emprunts"></div>
+  </section>
+
+  <!-- Script en module ES6 -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>

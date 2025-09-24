@@ -1,0 +1,138 @@
+/* ===============================
+   style.css - Gestion de Bibliothèque
+   =============================== */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f4f4f9;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+section {
+  margin: 20px 0;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  font-size: 1.4em;
+  color: #007BFF;
+}
+
+/* ===============================
+   Formulaires
+   =============================== */
+form input, form button {
+  margin: 5px 5px 10px 0;
+  padding: 8px;
+  font-size: 1em;
+}
+
+form input {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border 0.3s;
+}
+
+form input:focus {
+  border-color: #007BFF;
+  outline: none;
+}
+
+form button {
+  background: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #0056b3;
+}
+
+/* ===============================
+   Listes (Livres, Utilisateurs, Emprunts)
+   =============================== */
+#liste-livres div,
+#liste-utilisateurs div,
+#liste-emprunts div {
+  margin: 5px 0;
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 4px;
+  background: #f9f9f9;
+}
+
+#liste-livres div button,
+#liste-utilisateurs div button,
+#liste-emprunts div button {
+  margin-left: 10px;
+  padding: 4px 8px;
+  font-size: 0.9em;
+  border-radius: 4px;
+}
+
+#liste-livres div button,
+#liste-utilisateurs div button {
+  background: #dc3545; /* rouge pour supprimer */
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#liste-livres div button:hover,
+#liste-utilisateurs div button:hover {
+  background: #a71d2a;
+}
+
+#liste-emprunts div button {
+  background: #28a745; /* vert pour retourner */
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#liste-emprunts div button:hover {
+  background: #1c7c31;
+}
+
+/* ===============================
+   Responsive / Mobile
+   =============================== */
+@media (max-width: 600px) {
+  form input, form button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #liste-livres div,
+  #liste-utilisateurs div,
+  #liste-emprunts div {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #liste-livres div button,
+  #liste-utilisateurs div button,
+  #liste-emprunts div button {
+    margin-top: 5px;
+    margin-left: 0;
+  }
+}
